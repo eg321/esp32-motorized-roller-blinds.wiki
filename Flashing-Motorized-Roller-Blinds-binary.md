@@ -1,4 +1,4 @@
-The easiest way to flash binary files into your ESP8622/ ESP32 board is to use official utility from Espressif Systems (try to find it here: https://www.espressif.com/en/support/download/other-tools?keys=Flash+Download+Tools )
+The easiest way to flash binary files into your ESP8266/ ESP32 board is to use official utility from Espressif Systems (try to find it here: https://www.espressif.com/en/support/download/other-tools?keys=Flash+Download+Tools )
 
 This method is useful when you don't  want to build firmware from source files and configure build environment.
 
